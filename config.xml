@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="org.apache.cordova.hellocordova" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>TaskFlow</name>
+    <description>A beautiful task manager application.</description>
+    <author>Dev Mobile</author>
+    <content src="index.html" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <platform name="android">
+        <preference name="GradleVersion" value="8.14.3" />
+        <preference name="StatusBarBackgroundColor" value="#6C5CE7" />
+    </platform>
+</widget>

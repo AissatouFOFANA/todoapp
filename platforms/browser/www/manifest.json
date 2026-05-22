@@ -1,0 +1,11 @@
+{
+  "background_color": "#FFF",
+  "display": "standalone",
+  "name": "TaskFlow",
+  "short_name": "TaskFlow",
+  "version": "org.apache.cordova.hellocordova",
+  "description": "A beautiful task manager application.",
+  "author": "Dev Mobile",
+  "icons": [],
+  "start_url": "index.html"
+}

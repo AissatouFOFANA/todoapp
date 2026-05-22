@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob: 'unsafe-eval' https://code.jquery.com; style-src 'self' 'unsafe-inline' https://code.jquery.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://code.jquery.com; img-src 'self' data: blob: content:;">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Todo</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.5.0-rc1/jquery.mobile-1.5.0-rc1.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<div data-role="page" id="home">
+
+    <div data-role="header" data-theme="b">
+        <h1>Mes tâches</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <div class="add-box">
+            <input type="text" id="taskTitle" placeholder="Nouvelle tâche..." maxlength="100" data-role="none">
+            <button type="button" id="submitTask" onclick="addTask()" data-role="none">Ajouter</button>
+        </div>
+
+       
+        <div class="search-box">
+            <input type="search" id="searchInput" placeholder="Rechercher..." data-role="none" oninput="filterTasks()">
+        </div>
+
+        <p id="counter" class="counter"></p>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <p id="emptyState" class="empty">Aucune tâche pour le moment</p>
+
+        <div class="hint">
+            <span class="hint-right">→ compléter</span>
+            <span class="hint-left">supprimer ←</span>
+        </div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/mobile/1.5.0-rc1/jquery.mobile-1.5.0-rc1.min.js"></script>
+<script src="cordova.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
